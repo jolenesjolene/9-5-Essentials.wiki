@@ -10,3 +10,7 @@ We're looking to translate the mod into as many different languages as possible!
 * en_US
 
 _For submitting translations, private message me on my [discord](discordapp.com/users/1313593396614664207)._
+
+### **Versions**
+Below is a list of supported versions, mind that the latest is the only actively maintained one.
+* 1.21.8
