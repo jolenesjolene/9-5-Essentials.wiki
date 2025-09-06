@@ -2,7 +2,7 @@
 
 ***
 
-* Can be puffed 10 times, until it breaks. After 2 minutes the item will die on its own, this progression will be indicated by the cigarette's texture diminishing.
+* Can be puffed 9 times, until it breaks. After 2 minutes the item will die on its own, this progression will be indicated by the cigarette's texture diminishing.
 
 * The item can only be used once lit, which requires a flint and steel in the players off-hand.
 
