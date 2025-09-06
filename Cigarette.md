@@ -1,6 +1,5 @@
 ### **Use**
 
-
 ***
 
 * Can be puffed 10 times, until it breaks. After 2 minutes the item will die on its own, this progression will be indicated by the cigarette's texture diminishing.
