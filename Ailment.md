@@ -8,7 +8,7 @@
 
 * The player's max health will also be decreased by 1 heart with each level of the effect up to 5 total hearts.
 
-### **Crafting**
+### **Cause**
 
 ***
 
