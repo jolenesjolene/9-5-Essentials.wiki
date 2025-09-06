@@ -1,9 +1,9 @@
-## **Home**
+## **[Home](https://github.com/jolenesjolene/9-5-Essentials/wiki)**
 ### **Items**
-* Cigarette
+* [Cigarette](https://github.com/jolenesjolene/9-5-Essentials/wiki/Cigarette)
 * Tar Glob
-* Music Disc ~ The Dark Night
+* [Music Disc ~ The Dark Night](https://github.com/jolenesjolene/9-5-Essentials/wiki/Cigarette)
 ### **Blocks**
-* Block of Cigarettes
+* [Block of Cigarettes](https://github.com/jolenesjolene/9-5-Essentials/wiki/Cigarette)
 ### **Effects**
-* Ailment
+* [Ailment](https://github.com/jolenesjolene/9-5-Essentials/wiki/Ailment)
