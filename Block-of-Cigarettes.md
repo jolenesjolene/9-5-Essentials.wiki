@@ -1,6 +1,5 @@
 ### **Use**
 
-
 ***
 
 * A block, referencing the meme '500 Cigarettes'.
