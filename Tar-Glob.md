@@ -3,7 +3,7 @@
 
 ***
 
-* A key ingredient for crafting cigarettes.
+* A key ingredient for crafting [cigarettes](https://github.com/jolenesjolene/9-5-Essentials/wiki/Cigarette).
 
 ### **Crafting**
 
