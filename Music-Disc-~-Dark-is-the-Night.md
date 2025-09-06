@@ -2,7 +2,7 @@
 
 ***
 
-* Music disc, featuring the song 'Dark is the Night'.
+* Music disc, featuring the European song 'Dark is the Night'.
 
 ### **Obtaining**
 
