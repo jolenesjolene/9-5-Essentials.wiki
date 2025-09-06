@@ -1,9 +1,9 @@
 ## **Homepage**
-# **Items**
+### **Items**
 * Cigarette
 * Tar Glob
 * Music Disc ~ The Dark Night
-# **Blocks**
+### **Blocks**
 * Block of Cigarettes
-# **Effects**
+### **Effects**
 * Ailment
