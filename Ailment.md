@@ -2,9 +2,7 @@
 
 ***
 
-* A new status effect, which will cause the player to make audible coughing sounds randomly.
-
-* Under water breathing time will be reduced, due to being unable to hold your breath for extended periods of time.
+* A new status effect, which will cause the player to make audible coughing sounds randomly. _This feature has yet to be added, because I can't find a good coughing sound._
 
 * The player's max health will also be decreased by 1 heart with each level of the effect up to 5 total hearts.
 
