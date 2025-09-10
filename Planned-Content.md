@@ -7,3 +7,4 @@
 * Cigarette Smoke Particles
 * Ash
 * Ash Tainted Blocks
+* Improved Gunpowder Rush Icon
