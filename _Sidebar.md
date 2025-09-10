@@ -4,7 +4,6 @@
 * [Baguette](https://github.com/jolenesjolene/9-5-Essentials/wiki/Baguette)
 * [Longer Baguette](https://github.com/jolenesjolene/9-5-Essentials/wiki/Longer-Baguette)
 * [Tar Glob](https://github.com/jolenesjolene/9-5-Essentials/wiki/Tar-Glob)
-* [Music Disc ~ Dark is the Night](https://github.com/jolenesjolene/9-5-Essentials/wiki/Music-Disc-~-Dark-is-the-Night)
 ### **Blocks**
 * [Block of Cigarettes](https://github.com/jolenesjolene/9-5-Essentials/wiki/Block-of-Cigarettes)
 ### **Effects**
