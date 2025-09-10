@@ -10,3 +10,6 @@
 ### **Effects**
 * [Gunpowder Rush](https://github.com/jolenesjolene/9-5-Essentials/wiki/Gunpowder-Rush)
 * [Ailment](https://github.com/jolenesjolene/9-5-Essentials/wiki/Ailment)
+
+### **Planned Content**
+* [Planned Content](https://github.com/jolenesjolene/9-5-Essentials/wiki/Planned-Content)
