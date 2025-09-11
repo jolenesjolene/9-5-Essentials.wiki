@@ -1,10 +1,13 @@
-### **Version 1.1 (Next Update)**
+### **Version 1.2.0 (Next Update)**
 ***
 * New Music Disc (Dark is the Night)
 * Coughing Noises for Ailment effect.
-* Tar Glob Block
+* Tar Brick
+* Tar Bricks (Variated Textures)
 * Cigarette Smoke Particles
 * Improved Gunpowder Rush Icon
+* Scarves 
+* Berets
 ### **Future**
 ***
 * Coffee
