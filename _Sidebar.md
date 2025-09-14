@@ -5,6 +5,7 @@
 * [Longer Baguette](https://github.com/jolenesjolene/9-5-Essentials/wiki/Longer-Baguette)
 * [Tar Glob](https://github.com/jolenesjolene/9-5-Essentials/wiki/Tar-Glob)
 * [Tar Brick](https://github.com/jolenesjolene/9-5-Essentials/wiki/Tar-Brick)
+* [Music Disc](https://github.com/jolenesjolene/9-5-Essentials/wiki/Music-Disc-~-Dark-is-the-Night)
 ### **Blocks**
 * [Block of Cigarettes](https://github.com/jolenesjolene/9-5-Essentials/wiki/Block-of-Cigarettes)
 * [Tar Bricks](https://github.com/jolenesjolene/9-5-Essentials/wiki/Tar-Bricks)
