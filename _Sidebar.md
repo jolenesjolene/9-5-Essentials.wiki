@@ -4,8 +4,10 @@
 * [Baguette](https://github.com/jolenesjolene/9-5-Essentials/wiki/Baguette)
 * [Longer Baguette](https://github.com/jolenesjolene/9-5-Essentials/wiki/Longer-Baguette)
 * [Tar Glob](https://github.com/jolenesjolene/9-5-Essentials/wiki/Tar-Glob)
+* [Tar Brick](https://github.com/jolenesjolene/9-5-Essentials/wiki/Tar-Brick)
 ### **Blocks**
 * [Block of Cigarettes](https://github.com/jolenesjolene/9-5-Essentials/wiki/Block-of-Cigarettes)
+* [Tar Bricks](https://github.com/jolenesjolene/9-5-Essentials/wiki/Tar-Bricks)
 ### **Effects**
 * [Gunpowder Rush](https://github.com/jolenesjolene/9-5-Essentials/wiki/Gunpowder-Rush)
 * [Ailment](https://github.com/jolenesjolene/9-5-Essentials/wiki/Ailment)
