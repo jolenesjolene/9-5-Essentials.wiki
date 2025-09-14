@@ -8,4 +8,4 @@
 
 ***
 
-* Crafted by surrounding the 'Stal' music disc with 8 crumpled cigarettes.
+Crafted by surrounding the 'Stal' music disc with 8 crumpled cigarettes.
