@@ -3,7 +3,7 @@
 * [Nicotiana Plant](https://github.com/jolenesjolene/9-5-Essentials/wiki/Nicotiana-Plant)
 * [Coffee Bush](https://github.com/jolenesjolene/9-5-Essentials/wiki/Coffee-Bush)
 ### **Items**
-* [Cigarette](https://github.com/jolenesjolene/9-5-Essentials/wiki/Cigarette)
+* [Cigarettes](https://github.com/jolenesjolene/9-5-Essentials/wiki/Cigarettes)
 * [Coffee](https://github.com/jolenesjolene/9-5-Essentials/wiki/Coffee)
 * [Baguettes](https://github.com/jolenesjolene/9-5-Essentials/wiki/Baguettes)
 * [Tar](https://github.com/jolenesjolene/9-5-Essentials/wiki/Tar-Glob)
