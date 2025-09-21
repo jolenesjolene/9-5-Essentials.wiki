@@ -9,10 +9,9 @@
 * Tar Glob Block
 * Remove 'Longer Baguette'
 * Coffee
-> Beans, Cherries, Bushes, Effects (MAYBE)
+> Beans, Cherries, Bushes, Effects (ALL COFFEE STUFF IS A MAYBE)
 * Coughing Noises for Ailment effect.
 * Cigarette Smoke Particles
-* Improved Gunpowder Rush Icon
 ### **Future Updates**
 * Advancements
 * Berets
