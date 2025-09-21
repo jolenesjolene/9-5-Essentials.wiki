@@ -8,7 +8,8 @@
 * Tobacco Leaves and Dried Leaves, incorporated into cigarette crafting
 * Tar Glob Block
 * Remove 'Longer Baguette'
-* Coffee > Beans, Cherries, Bushes, Effects
+* Coffee
+> Beans, Cherries, Bushes, Effects
 * Coughing Noises for Ailment effect.
 * Cigarette Smoke Particles
 * Improved Gunpowder Rush Icon
