@@ -12,3 +12,14 @@
 * Improved Gunpowder Rush Icon
 * Scarves 
 * Berets
+* Gambling
+> Chewing Gum
+> Melon
+> 7
+> Cherry
+> Grape
+> Banana
+> Orange
+> Clover
+* Coins
+* Chewing Gum Food Item
