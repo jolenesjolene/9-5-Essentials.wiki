@@ -11,6 +11,7 @@
 * Coughing Noises for Ailment effect.
 * Cigarette Smoke Particles
 ### **Future Updates**
+***
 * Coffee
 > Beans, Cherries, Bushes, Effects
 * Advancements
