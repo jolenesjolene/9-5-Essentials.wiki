@@ -13,12 +13,11 @@
 * Cigarette Smoke Particles
 * Improved Gunpowder Rush Icon
 ### **Future Updates**
-* Scarves 
 * Berets
 * Ash
-* Ash Tainted Blocks
-* Gambling
-Slot Machine with Icons
+* Ash Bleached Planks
+* Slot Machine with Icons
 > Chewing Gum, Melon, 7, Cherry, Grape, Banana, Orange, Clover
 * Coins > Crafted with 4 gold nuggets
 * Chewing Gum Food Item > (Takes a long time to consume, once consumed player is given 'Chewed Gum', which can be eaten for an achievement).
+* Dice Block and Item
