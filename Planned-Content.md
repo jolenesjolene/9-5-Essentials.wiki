@@ -25,3 +25,5 @@
 * Chewing Gum Food Item
 > (Takes a long time to consume, once consumed player is given 'Chewed Gum', which can be eaten for an achievement).
 * Dice Block and Item
+* Beer??
+* Vodka??
