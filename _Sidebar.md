@@ -5,7 +5,7 @@
 ### **Items**
 * [Cigarettes](https://github.com/jolenesjolene/9-5-Essentials/wiki/Cigarettes)
 * [Coffee](https://github.com/jolenesjolene/9-5-Essentials/wiki/Coffee)
-* [Baguettes](https://github.com/jolenesjolene/9-5-Essentials/wiki/Baguettes)
+* [Baguette](https://github.com/jolenesjolene/9-5-Essentials/wiki/Baguettes)
 * [Tar](https://github.com/jolenesjolene/9-5-Essentials/wiki/Tar-Glob)
 * [Music Disc](https://github.com/jolenesjolene/9-5-Essentials/wiki/Music-Disc-~-Dark-is-the-Night)
 ### **Blocks**
