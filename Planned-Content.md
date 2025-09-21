@@ -1,4 +1,4 @@
-### **Version 1.2.0 (Next Update)**
+### **Version 2.0 (Next Update)**
 ***
 * New Mod Textures
 * New Music Disc
