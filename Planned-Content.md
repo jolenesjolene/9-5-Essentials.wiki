@@ -14,6 +14,7 @@
 * Cigarette Smoke Particles
 * Improved Gunpowder Rush Icon
 ### **Future Updates**
+* Advancements
 * Berets
 * Ash
 * Ash Bleached Planks
