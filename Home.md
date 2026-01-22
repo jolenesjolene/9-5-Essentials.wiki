@@ -9,7 +9,7 @@ This wiki, unless otherwise stated, always refers to the latest version of the m
 We're looking to translate the mod into as many different languages as possible! As it's still under development, things may change, meaning translations may not always be able to keep up. Regardless, any effort is appreciated! _Below is a list of the currently completed translations._
 * en_US
 
-_For submitting translations, private message me on my discord (@jolenesjolene)._
+_For submitting translations, private message me on my discord (@imfullof)._
 
 ### **Versions**
 Below is a list of supported versions, mind that the latest is the only actively maintained one.
